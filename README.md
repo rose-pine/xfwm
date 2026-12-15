@@ -9,7 +9,7 @@
 
 ## Usage
 
-1. Download the latest release from [releases page](https://github.com/hridyansx/rose-pine-xfwm4/releases/latest).
+1. Download the latest release from [releases page](https://github.com/hridyansx/rose-pine-xfwm/releases/latest).
 2. Extract the contents of `rose-pine-xfwm4.zip` into `~/.themes`.
 3. Go to Settings > Window Manager and select you favourite theme.
 > This theme includes scaled variants for high-resolution screens named with -hdpi and -xhdpi suffixes.
