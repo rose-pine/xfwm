@@ -1,40 +1,49 @@
 <p align="center">
     <img src="https://github.com/rose-pine/rose-pine-theme/raw/main/assets/icon.png" width="80" />
-    <h2 align="center">Rosé Pine for App</h2>
+    <h2 align="center">Rosé Pine for xfwm</h2>
 </p>
 
 <p align="center">All natural pine, faux fur and a bit of soho vibes for the classy minimalist</p>
 
+> This is based on the [Qogir-theme](https://github.com/vinceliuice/Qogir-theme.git). 
+
 ## Usage
 
-1. Open App
-2. Under settings, import `rose-pine.theme`
-3. Select `Rosé Pine` from the themes dropdown
+1. Download the latest release from [releases page](https://github.com/hridyansx/rose-pine-xfwm4/releases/latest).
+2. Extract the contents of `rose-pine-xfwm4.zip` into `~/.themes`.
+3. Go to Settings > Window Manager and select you favourite theme.
+> This theme includes scaled variants for high-resolution screens named with -hdpi and -xhdpi suffixes.
+
 
 ## Gallery
 
 ### Rosé Pine
 
-<img width="256" alt="Rosé Pine with App" src="https://github.com/user-attachments/assets/3d9df6a3-0ee3-43f2-b934-83cf8f2806c2" />
+<img width="256" alt="Rosé Pine with xfwm4" src="https://raw.githubusercontent.com/hridyansx/rose-pine-xfwm/main/uploads/preview.jpg" />
 
 ### Rosé Pine Moon
 
-<img width="256" alt="Rosé Pine Moon with App" src="https://github.com/user-attachments/assets/0acf279b-492c-4d75-acba-9de1d6cc8fcb" />
+<img width="256" alt="Rosé Pine Moon with xfwm4" src="https://raw.githubusercontent.com/hridyansx/rose-pine-xfwm/main/uploads/preview-moon.jpg" />
 
 ### Rosé Pine Dawn
 
-<img width="256" alt="Rosé Pine Dawn with App" src="https://github.com/user-attachments/assets/fb1b1d16-55e8-45db-b388-7c25250b8022" />
+<img width="256" alt="Rosé Pine Dawn with xfwm4" src="https://raw.githubusercontent.com/hridyansx/rose-pine-xfwm/main/uploads/preview-dawn.jpg" />
 
 ## Thanks to
 
-- [You, it's you!](https://github.com/<username>)
+- [hridyansx](https://github.com/hridyansx)
 
 ## Contributing
+
+Build using :
+```sh
+./build.sh
+```
 
 <!-- BLOOM_BUILD_START -->
 This theme was built using [bloom](https://github.com/rose-pine/rose-pine-bloom):
 
 ```sh
-bloom build template.yaml --output dist --prefix $ --format hex
+bloom build assets/template --output assets --prefix $ --format hex
 ```
 <!-- BLOOM_BUILD_END -->
