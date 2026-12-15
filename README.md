@@ -19,15 +19,15 @@
 
 ### Rosé Pine
 
-<img width="256" alt="Rosé Pine with xfwm4" src="https://raw.githubusercontent.com/hridyansx/rose-pine-xfwm/main/uploads/preview.jpg" />
+<img width="512" alt="Rosé Pine with xfwm4" src="https://raw.githubusercontent.com/hridyansx/rose-pine-xfwm/main/uploads/preview.jpg" />
 
 ### Rosé Pine Moon
 
-<img width="256" alt="Rosé Pine Moon with xfwm4" src="https://raw.githubusercontent.com/hridyansx/rose-pine-xfwm/main/uploads/preview-moon.jpg" />
+<img width="512" alt="Rosé Pine Moon with xfwm4" src="https://raw.githubusercontent.com/hridyansx/rose-pine-xfwm/main/uploads/preview-moon.jpg" />
 
 ### Rosé Pine Dawn
 
-<img width="256" alt="Rosé Pine Dawn with xfwm4" src="https://raw.githubusercontent.com/hridyansx/rose-pine-xfwm/main/uploads/preview-dawn.jpg" />
+<img width="512" alt="Rosé Pine Dawn with xfwm4" src="https://raw.githubusercontent.com/hridyansx/rose-pine-xfwm/main/uploads/preview-dawn.jpg" />
 
 ## Thanks to
 
