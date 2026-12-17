@@ -26,9 +26,6 @@ INDEX="assets.txt"
             ;;
         esac
 
-        if [ -f $ASSETS_DIR/$i.png ]; then
-          echo $ASSETS_DIR/$i.png exists.
-        else
           echo
           echo Rendering $ASSETS_DIR/$i.png
           $INKSCAPE --export-id=$i \
@@ -36,7 +33,6 @@ INDEX="assets.txt"
                     --export-dpi=$dpi \
                     --export-filename=$ASSETS_DIR/$i.png $SRC_FILE >/dev/null \
           && $OPTIPNG -o7 --quiet $ASSETS_DIR/$i.png 
-        fi
 
         done
       done

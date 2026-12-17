@@ -625,7 +625,7 @@
            style="opacity:1;fill:#464261;fill-opacity:0.0980392;stroke:none;stroke-width:0.92;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers" />
         <path
            style="opacity:1;fill:#464261;fill-opacity:1;stroke:none;stroke-width:0.450564;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.494118;paint-order:stroke fill markers"
-           d="m -26,-687.63782 v 9 h 9 v -9 z m 1,1 h 7 v 7 h -7 z"
+           d="m -26,-685.63782 v 5 a 2,2 45 0 0 2,2 h 5 a 2,2 135 0 0 2,-2 v -5 a 2,2 45 0 0 -2,-2 h -5 a 2,2 135 0 0 -2,2 z m 2,-1 h 5 a 1,1 45 0 1 1,1 l 0,5 a 1,1 135 0 1 -1,1 h -5 a 1,1 45 0 1 -1,-1 l 0,-5 a 1,1 135 0 1 1,-1 z"
            id="path515"
            inkscape:connector-curvature="0"
            sodipodi:nodetypes="cccccccccc" />
@@ -722,7 +722,7 @@
            style="opacity:0;fill:#1f1f1f;fill-opacity:0.0980392;stroke:none;stroke-width:0.92;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers" />
         <path
            style="opacity:1;fill:#9893a5;fill-opacity:1;stroke:none;stroke-width:0.450564;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.494118;paint-order:stroke fill markers"
-           d="m -26,-687.63782 v 9 h 9 v -9 z m 1,1 h 7 v 7 h -7 z"
+           d="m -26,-685.63782 v 5 a 2,2 45 0 0 2,2 h 5 a 2,2 135 0 0 2,-2 v -5 a 2,2 45 0 0 -2,-2 h -5 a 2,2 135 0 0 -2,2 z m 2,-1 h 5 a 1,1 45 0 1 1,1 l 0,5 a 1,1 135 0 1 -1,1 h -5 a 1,1 45 0 1 -1,-1 l 0,-5 a 1,1 135 0 1 1,-1 z"
            id="path634"
            inkscape:connector-curvature="0"
            sodipodi:nodetypes="cccccccccc" />
@@ -820,7 +820,7 @@
            sodipodi:nodetypes="cccccccccc"
            inkscape:connector-curvature="0"
            id="path658"
-           d="m -26,-687.63782 v 9 h 9 v -9 z m 1,1 h 7 v 7 h -7 z"
+           d="m -26,-685.63782 v 5 a 2,2 45 0 0 2,2 h 5 a 2,2 135 0 0 2,-2 v -5 a 2,2 45 0 0 -2,-2 h -5 a 2,2 135 0 0 -2,2 z m 2,-1 h 5 a 1,1 45 0 1 1,1 l 0,5 a 1,1 135 0 1 -1,1 h -5 a 1,1 45 0 1 -1,-1 l 0,-5 a 1,1 135 0 1 1,-1 z"
            style="opacity:1;fill:#464261;fill-opacity:1;stroke:none;stroke-width:0.450564;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.494118;paint-order:stroke fill markers" />
       </g>
     </g>
@@ -847,7 +847,7 @@
            height="23"
            width="23"
            id="rect668"
-           style="opacity:1;fill:#b4637acc;fill-opacity:1;stroke:none;stroke-width:0.92;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers" />
+           style="opacity:1;fill:#b4637a;fill-opacity:0.8;stroke:none;stroke-width:0.92;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers" />
         <path
            inkscape:connector-curvature="0"
            id="path670"
@@ -917,7 +917,7 @@
            sodipodi:nodetypes="cccccccccc"
            inkscape:connector-curvature="0"
            id="path682"
-           d="m -26,-687.63782 v 9 h 9 v -9 z m 1,1 h 7 v 7 h -7 z"
+           d="m -26,-685.63782 v 5 a 2,2 45 0 0 2,2 h 5 a 2,2 135 0 0 2,-2 v -5 a 2,2 45 0 0 -2,-2 h -5 a 2,2 135 0 0 -2,2 z m 2,-1 h 5 a 1,1 45 0 1 1,1 l 0,5 a 1,1 135 0 1 -1,1 h -5 a 1,1 45 0 1 -1,-1 l 0,-5 a 1,1 135 0 1 1,-1 z"
            style="opacity:1;fill:#464261;fill-opacity:1;stroke:none;stroke-width:0.450564;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.494118;paint-order:stroke fill markers" />
       </g>
     </g>
@@ -999,7 +999,7 @@
          sodipodi:nodetypes="ccccccccccccccccccccc"
          inkscape:connector-curvature="0"
          id="path664-8"
-         d="m 17,666.36215 v 2 h -2 v 6.99999 l 7,1e-5 v -2 h 2 v -7.00001 z m 1,1 h 5 v 5 h -1 v -4 h -4 z m -2,2 h 5 v 5 h -5 z"
+         d="m 17,668.36215 a 2,2 135 0 0 -2,2 v 2.99999 a 2.0000029,2.0000029 45.000041 0 0 2,2 l 3,1e-5 a 1.9999971,1.9999971 135.00004 0 0 2,-2 2,2 135 0 0 2,-2 v -3.00001 a 1.9999971,1.9999971 44.999959 0 0 -2,-2 l -3,1e-5 a 2.0000029,2.0000029 134.99996 0 0 -2,2 z m 2,-1 h 3 a 1,1 45 0 1 1,1 l 0,3 a 1,1 135 0 1 -1,1 v -2 a 2,2 45 0 0 -2,-2 h -2 a 1,1 135 0 1 1,-1 z m -2,2 h 3 a 1,1 45 0 1 1,1 v 3 a 1,1 135 0 1 -1,1 h -3 a 1,1 45 0 1 -1,-1 v -3 a 1,1 135 0 1 1,-1 z"
          style="display:inline;opacity:1;fill:#464261;fill-opacity:1;stroke:none;stroke-width:0.350438;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.494118;paint-order:stroke fill markers" />
     </g>
     <g
@@ -1119,7 +1119,7 @@
          sodipodi:nodetypes="ccccccccccccccccccccc"
          inkscape:connector-curvature="0"
          id="path664-8-3"
-         d="m 50,666.36215 v 2 h -2 v 6.99999 l 7,1e-5 v -2 h 2 v -7.00001 z m 1,1 h 5 v 5 h -1 v -4 h -4 z m -2,2 h 5 v 5 h -5 z"
+         d="m 50,668.36215 a 2,2 135 0 0 -2,2 v 2.99999 a 2.0000029,2.0000029 45.000041 0 0 2,2 l 3,1e-5 a 1.9999971,1.9999971 135.00004 0 0 2,-2 2,2 135 0 0 2,-2 v -3.00001 a 1.9999971,1.9999971 44.999959 0 0 -2,-2 l -3,1e-5 a 2.0000029,2.0000029 134.99996 0 0 -2,2 z m 2,-1 h 3 a 1,1 45 0 1 1,1 l 0,3 a 1,1 135 0 1 -1,1 v -2 a 2,2 45 0 0 -2,-2 h -2 a 1,1 135 0 1 1,-1 z m -2,2 h 3 a 1,1 45 0 1 1,1 v 3 a 1,1 135 0 1 -1,1 h -3 a 1,1 45 0 1 -1,-1 v -3 a 1,1 135 0 1 1,-1 z"
          style="display:inline;opacity:1;fill:#464261;fill-opacity:1;stroke:none;stroke-width:0.350438;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.494118;paint-order:stroke fill markers" />
     </g>
     <g
@@ -1161,7 +1161,7 @@
          sodipodi:nodetypes="ccccccccccccccccccccc"
          inkscape:connector-curvature="0"
          id="path664-8-6"
-         d="m 83,666.36215 v 2 h -2 v 6.99999 l 7,1e-5 v -2 h 2 v -7.00001 z m 1,1 h 5 v 5 h -1 v -4 h -4 z m -2,2 h 5 v 5 h -5 z"
+         d="m 83,668.36215 a 2,2 135 0 0 -2,2 v 2.99999 a 2.0000029,2.0000029 45.000041 0 0 2,2 l 3,1e-5 a 1.9999971,1.9999971 135.00004 0 0 2,-2 2,2 135 0 0 2,-2 v -3.00001 a 1.9999971,1.9999971 44.999959 0 0 -2,-2 l -3,1e-5 a 2.0000029,2.0000029 134.99996 0 0 -2,2 z m 2,-1 h 3 a 1,1 45 0 1 1,1 v 3 a 1,1 135 0 1 -1,1 v -2 a 2,2 45 0 0 -2,-2 h -2 a 1,1 135 0 1 1,-1 z m -2,2 h 3 a 1,1 45 0 1 1,1 l 0,3 a 1,1 135 0 1 -1,1 h -3 a 1,1 45 0 1 -1,-1 l 0,-3 a 1,1 135 0 1 1,-1 z"
          style="display:inline;opacity:1;fill:#464261;fill-opacity:1;stroke:none;stroke-width:0.350438;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.494118;paint-order:stroke fill markers" />
     </g>
     <g
@@ -1203,7 +1203,7 @@
          sodipodi:nodetypes="ccccccccccccccccccccc"
          inkscape:connector-curvature="0"
          id="path664-8-7"
-         d="m 116,666.36215 v 2 h -2 v 6.99999 l 7,1e-5 v -2 h 2 v -7.00001 z m 1,1 h 5 v 5 h -1 v -4 h -4 z m -2,2 h 5 v 5 h -5 z"
+         d="m 116,668.36215 a 2,2 135 0 0 -2,2 v 2.99999 a 2.0000029,2.0000029 45.000041 0 0 2,2 l 3,1e-5 a 1.9999971,1.9999971 135.00004 0 0 2,-2 2,2 135 0 0 2,-2 l 0,-3.00001 a 1.9999971,1.9999971 44.999959 0 0 -2,-2 l -3,1e-5 a 2.0000029,2.0000029 134.99996 0 0 -2,2 z m 2,-1 h 3 a 1,1 45 0 1 1,1 l 0,3 a 1,1 135 0 1 -1,1 v -2 a 2,2 45 0 0 -2,-2 h -2 a 1,1 135 0 1 1,-1 z m -2,2 h 3 a 1,1 45 0 1 1,1 v 3 a 1,1 135 0 1 -1,1 h -3 a 1,1 45 0 1 -1,-1 v -3 a 1,1 135 0 1 1,-1 z"
          style="display:inline;opacity:1;fill:#9893a5;fill-opacity:1;stroke:none;stroke-width:0.350438;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.494118;paint-order:stroke fill markers" />
     </g>
     <g
